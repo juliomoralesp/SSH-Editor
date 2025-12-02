@@ -1,0 +1,16 @@
+J:\SSH Editor\SSH Editor\bin\Debug\net9.0-windows\SSH Editor.exe
+J:\SSH Editor\SSH Editor\bin\Debug\net9.0-windows\SSH Editor.deps.json
+J:\SSH Editor\SSH Editor\bin\Debug\net9.0-windows\SSH Editor.runtimeconfig.json
+J:\SSH Editor\SSH Editor\bin\Debug\net9.0-windows\SSH Editor.dll
+J:\SSH Editor\SSH Editor\bin\Debug\net9.0-windows\SSH Editor.pdb
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH_Editor.Form1.resources
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.csproj.GenerateResource.cache
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.GeneratedMSBuildEditorConfig.editorconfig
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.AssemblyInfoInputs.cache
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.AssemblyInfo.cs
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.csproj.CoreCompileInputs.cache
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.dll
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\refint\SSH Editor.dll
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.pdb
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\SSH Editor.genruntimeconfig.cache
+J:\SSH Editor\SSH Editor\obj\Debug\net9.0-windows\ref\SSH Editor.dll

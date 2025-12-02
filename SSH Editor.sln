@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SSH Editor", "SSH Editor\SSH Editor.csproj", "{B12FEEF0-BA9D-4AD8-A842-A7BCAC59E0D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B12FEEF0-BA9D-4AD8-A842-A7BCAC59E0D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B12FEEF0-BA9D-4AD8-A842-A7BCAC59E0D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B12FEEF0-BA9D-4AD8-A842-A7BCAC59E0D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B12FEEF0-BA9D-4AD8-A842-A7BCAC59E0D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E203AC2-AE46-4B95-B007-C796B37A3B1F}
+	EndGlobalSection
+EndGlobal
