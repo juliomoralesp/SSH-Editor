@@ -1,31 +1,29 @@
 {
   "format": 1,
   "restore": {
-    "J:\\SSH Editor\\SSH Editor\\SSH Editor.csproj": {}
+    "C:\\Users\\ju_mo\\source\\repos\\SSH Editor\\SSH Editor\\SSH Editor.csproj": {}
   },
   "projects": {
-    "J:\\SSH Editor\\SSH Editor\\SSH Editor.csproj": {
+    "C:\\Users\\ju_mo\\source\\repos\\SSH Editor\\SSH Editor\\SSH Editor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "J:\\SSH Editor\\SSH Editor\\SSH Editor.csproj",
+        "projectUniqueName": "C:\\Users\\ju_mo\\source\\repos\\SSH Editor\\SSH Editor\\SSH Editor.csproj",
         "projectName": "SSH Editor",
-        "projectPath": "J:\\SSH Editor\\SSH Editor\\SSH Editor.csproj",
+        "projectPath": "C:\\Users\\ju_mo\\source\\repos\\SSH Editor\\SSH Editor\\SSH Editor.csproj",
         "packagesPath": "C:\\Users\\ju_mo\\.nuget\\packages\\",
-        "outputPath": "J:\\SSH Editor\\SSH Editor\\obj\\",
+        "outputPath": "C:\\Users\\ju_mo\\source\\repos\\SSH Editor\\SSH Editor\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
           "C:\\Users\\ju_mo\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net9.0-windows"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -45,7 +43,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net9.0-windows7.0": {
@@ -69,7 +67,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
